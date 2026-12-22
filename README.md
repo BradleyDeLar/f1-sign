@@ -30,4 +30,4 @@ No firmware release has been published yet. The manifest currently reports `avai
 5. Add release notes and commit the binary and manifest together.
 6. Keep `available` set to `false` until a tested binary and matching checksum are ready.
 
-Never publish source files, Wi-Fi credentials, MQTT credentials, private keys or signing secrets here.
+Never publish source files, Wi-Fi credentials, MQTT credentials, private keys or signing secrets here. Also ensure the compiled firmware binary does not contain reusable credentials: binaries in this public repository can be downloaded and inspected by anyone.
