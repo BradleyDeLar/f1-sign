@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "product": "F1 Sign",
+  "board": "ESP32-C3",
+  "channel": "stable",
+  "available": false,
+  "version": "0.0.0",
+  "minimum_version": null,
+  "firmware_url": null,
+  "sha256": null,
+  "release_notes": "No public firmware release has been published yet."
+}
